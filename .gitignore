@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Edition archives (regenerate with zip-edition.ps1)
+editions/**/*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

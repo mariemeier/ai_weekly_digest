@@ -47,6 +47,12 @@ Config: [`config/editorial-brief.md`](config/editorial-brief.md), [`config/edito
 .\.agent-scripts\zip-edition.ps1 -EditionId 2026-W51
 ```
 
+## Automate every Monday
+
+1. Git remote is configured (`origin` → GitHub).
+2. Follow [`docs/AUTOMATION-SETUP.md`](docs/AUTOMATION-SETUP.md) to create a **Cursor Scheduled Automation**.
+3. Test build: `.\.agent-scripts\weekly-pipeline-test.ps1`
+
 ## More
 
 - Publishing: [`docs/PUBLISHING.md`](docs/PUBLISHING.md)  

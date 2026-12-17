@@ -1,0 +1,8 @@
+Run the weekly-ai-digest skill for the current ISO week.
+
+1. Write editions/YYYY-Www/data/edition.json (8–15 stories, full editorial body sections: essentials, context, technical, why_it_matters, critical_perspective; no images).
+2. Run: python build/validate_edition.py YYYY-Www
+3. Run: python build/build_edition.py YYYY-Www
+4. If validation or build fails, fix edition.json and retry once.
+5. Commit and push to main: new edition folder, updated site/index.html, LATEST.txt, manifest.json. Do not commit edition ZIP files.
+6. Reply with: edition id, featured title, story count, and local path editions/YYYY-Www/index.html (from LATEST.txt).

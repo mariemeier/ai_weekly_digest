@@ -30,3 +30,16 @@ Mail clients block local paths. Use either:
 | `zip_path` | Relative path to edition ZIP |
 
 Script `zip-edition.ps1` updates `zip_path` automatically.
+
+## Default after weekly automation (no extra setup)
+
+1. **Git pull** on your machine → open path in `LATEST.txt` or `site/index.html`.
+2. **Automation chat reply** — include edition id and featured title in the prompt (see `automation-prompt.txt`).
+
+## Optional: GitHub Pages
+
+Push `site/` + `editions/` to `main`; enable Pages on the repo root. Set `public_url` in `manifest.json` after deploy — then email/Slack can link to `https://<user>.github.io/ai_weekly_digest/site/index.html`. See [PUBLISHING.md](PUBLISHING.md).
+
+## Optional: Slack
+
+Add a Slack message action to the Cursor Automation after the agent completes (teaser from `manifest.json` + link to repo or Pages).
