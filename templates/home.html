@@ -1,0 +1,31 @@
+<div class="edition-meta">
+  <span>AI Weekly Digest — {{WEEK_LABEL}}</span>
+  <span>{{WINDOW}}</span>
+</div>
+
+<aside class="summary-box article-prose">
+  <h2 class="summary-box-title">Summary</h2>
+  {{EDITORIAL_INTRO}}
+</aside>
+
+<article class="featured-story featured-story--compact {{FEATURED_CAT_CLASS}}">
+  <p class="hero-kicker">Featured · {{FEATURED_TOPIC}} · {{FEATURED_DATE}}</p>
+  <h2 class="featured-title"><a href="{{FEATURED_LINK}}">{{FEATURED_TITLE}}</a></h2>
+  <p class="featured-deck">{{FEATURED_DECK}}</p>
+  <p class="btn-row"><a class="btn" href="{{FEATURED_LINK}}">Read the full story</a></p>
+</article>
+
+<div class="layout">
+  <div class="main-col">
+    <h2 class="section-head" id="general">General AI</h2>
+    <div class="category-blurb article-prose">{{GENERAL_INTRO}}</div>
+    <div class="card-grid two">{{GENERAL_CARDS}}</div>
+
+    <h2 class="section-head section-head--health" id="health">Health &amp; Research</h2>
+    <div class="category-blurb article-prose">{{HEALTH_INTRO}}</div>
+    <div class="card-grid two">{{HEALTH_CARDS}}</div>
+  </div>
+  <aside class="sidebar">
+    {{SIDEBAR}}
+  </aside>
+</div>
